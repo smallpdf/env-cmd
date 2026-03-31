@@ -38,7 +38,7 @@
   },
   "homepage": "https://github.com/toddbluhm/env-cmd#readme",
   "dependencies": {
-    "cross-spawn": "^5.0.1"
+    "cross-spawn": "^7.0.6"
   },
   "devDependencies": {
     "better-assert": "^1.0.2",
